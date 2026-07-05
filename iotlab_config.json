@@ -1,0 +1,31 @@
+{
+  "_comment": "IoTLab Framework Configuration — ESZG517",
+  "mqtt": {
+    "broker":   "broker.hivemq.com",
+    "port":     8883,
+    "username": "2025ca01113",
+    "password": "Bits@938054",
+    "tls":      true,
+    "keepalive": 60,
+    "topics": {
+      "weather":    "eszg517/lab/weather",
+      "smarthome":  "eszg517/home",
+      "alerts":     "eszg517/alerts"
+    }
+  },
+  "influxdb": {
+    "url":    "https://us-east-1-1.aws.cloud2.influxdata.com",
+    "token":  "nL7o00-hXaqOz5IgvfK24863-_QjK5BiuCabBQODNCQKcFNwW1k4OnTZ_ZWUSQ64W_H4Bd1UeCUAVhGgKiWi_Q==",
+    "org":    "iot-lab-eszg517",
+    "bucket": "iotlab"
+  },
+  "device": {
+    "weather_id":   "ESZG517_WeatherNode_01",
+    "smarthome_id": "ESZG517_SmartHome_01",
+    "location":     "Lab_Room"
+  },
+  "publisher": {
+    "interval_seconds": 5,
+    "qos": 1
+  }
+}
